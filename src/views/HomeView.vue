@@ -1,9 +1,17 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+import TodoList from '@/components/TodoList.vue'
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+  <div class="home">
+    <TodoList />
+  </div>
 </template>
+
+<style scoped>
+.home {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+</style>
